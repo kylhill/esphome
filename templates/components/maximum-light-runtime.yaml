@@ -1,0 +1,17 @@
+---
+# Hard maximum runtime for selected exterior lights, independent of Home Assistant.
+script:
+  - id: maximum_runtime
+    mode: single
+    then:
+      - delay: 2h
+      - light.turn_off: relay_light
+
+light:
+  - id: !extend relay_light
+    on_turn_on:
+      - then:
+          - script.execute: maximum_runtime
+    on_turn_off:
+      - then:
+          - script.stop: maximum_runtime

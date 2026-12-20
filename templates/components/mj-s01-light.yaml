@@ -19,11 +19,11 @@ light:
     icon: $device_icon
     output: relay_output
     on_turn_on:
-      then:
-        - light.turn_on: blue_led
+      - then:
+          - light.turn_on: blue_led
     on_turn_off:
-      then:
-        - light.turn_off: blue_led
-        - light.turn_off: red_led
-        - script.stop: light_off_timer
+      - then:
+          - light.turn_off: blue_led
+          - light.turn_off: red_led
+          - script.stop: light_off_timer
     restore_state: all

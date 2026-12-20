@@ -8,3 +8,4 @@ substitutions:
 packages:
   common: !include templates/common.yaml
   device: !include templates/mj-st02.yaml
+  maximum_runtime: !include templates/components/maximum-light-runtime.yaml

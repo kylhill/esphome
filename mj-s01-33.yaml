@@ -10,6 +10,7 @@ packages:
   common: !include templates/common.yaml
   actions: !include templates/components/device-action.yaml
   device: !include templates/mj-s01-light-auto.yaml
+  maximum_runtime: !include templates/components/maximum-light-runtime.yaml
 
 script:
   - id: !extend on_double

@@ -26,6 +26,7 @@ tuya:
 
 light:
   - platform: tuya
+    id: relay_light
     name: None
     icon: $device_icon
     switch_datapoint: 1
