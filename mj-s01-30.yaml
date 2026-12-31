@@ -10,3 +10,6 @@ substitutions:
 packages:
   common: !include templates/common.yaml
   device: !include templates/mj-s01-light-auto.yaml
+
+wifi:
+  power_save_mode: NONE
